@@ -1,10 +1,10 @@
 // Offline support: the app shell is cached on first visit; afterwards the game
 // works without a network. Each build has its own cache name, so an update
 // replaces the old files on the next visit.
-const CACHE = "melyjarok-154bac85af";
+const CACHE = "melyjarok-7f6d6e5a82";
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", ...["./assets/index-gLEMLn6H.js","./assets/index-ziQAAG_b.css","./models/Eyebrows_Female.glb","./models/Eyebrows_Regular.glb","./models/Female_Ranger.glb","./models/Hair_Beard.glb","./models/Hair_Long.glb","./models/Hair_SimpleParted.glb","./models/Imp.glb","./models/Male_Peasant.glb","./models/Male_Ranger.glb","./models/Puglin.glb","./models/Superhero_Female_FullBody.glb","./models/Superhero_Male_FullBody.glb","./models/anims.glb"]])));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", ...["./assets/index-T069humv.js","./assets/index-ziQAAG_b.css","./models/Eyebrows_Female.glb","./models/Eyebrows_Regular.glb","./models/Female_Ranger.glb","./models/Hair_Beard.glb","./models/Hair_Long.glb","./models/Hair_SimpleParted.glb","./models/Imp.glb","./models/Male_Peasant.glb","./models/Male_Ranger.glb","./models/Puglin.glb","./models/Superhero_Female_FullBody.glb","./models/Superhero_Male_FullBody.glb","./models/anims.glb"]])));
   self.skipWaiting();
 });
 
