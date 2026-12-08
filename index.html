@@ -11,24 +11,26 @@
     <link rel="manifest" href="manifest.webmanifest" />
     <link rel="icon" href="icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="icon-192.png" />
-    <script type="module" crossorigin src="./assets/index-CRj9VDSS.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Dl2wn7Fy.css">
+    <script type="module" crossorigin src="./assets/index-BKxTUUrJ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BQKIAVOX.css">
   </head>
   <body>
     <div id="app">
       <header id="hud">
         <div id="info"><div id="status">Betöltés…</div><div id="hint"></div></div>
-        <div id="phases" aria-label="Szakaszok"><span data-p="hero">1 · Hős</span><span data-p="exploration">2 · Felfedezés</span><span data-p="villain">3 · Szörnyek</span></div>
-        <button id="sound-btn" type="button" title="Hang és zene" aria-label="Hang és zene">🔊</button>
-        <div id="sound-pop" hidden>
-          <label>Effektek <input id="snd-sfx" type="range" min="0" max="1" step="0.05" /></label>
-          <label>Zene <input id="snd-music" type="range" min="0" max="1" step="0.05" /></label>
-          <label class="mute"><input id="snd-mute" type="checkbox" /> Némítás</label>
+        <div id="hud-ctrl">
+          <div id="phases" aria-label="Szakaszok"><span data-p="hero">1 · Hős</span><span data-p="exploration">2 · Felfedezés</span><span data-p="villain">3 · Szörnyek</span></div>
+          <button id="sound-btn" type="button" title="Hang és zene" aria-label="Hang és zene">🔊</button>
+          <div id="sound-pop" hidden>
+            <label>Effektek <input id="snd-sfx" type="range" min="0" max="1" step="0.05" /></label>
+            <label>Zene <input id="snd-music" type="range" min="0" max="1" step="0.05" /></label>
+            <label class="mute"><input id="snd-mute" type="checkbox" /> Némítás</label>
+          </div>
+          <button id="new-game" type="button">Menü</button>
+          <button id="rules-btn" type="button">Szabályok</button>
+          <button id="view-btn" type="button">2D nézet</button>
+          <button id="end-phase" type="button">Tovább ▶</button>
         </div>
-        <button id="new-game" type="button">Menü</button>
-        <button id="rules-btn" type="button">Szabályok</button>
-        <button id="view-btn" type="button">2D nézet</button>
-        <button id="end-phase" type="button">Tovább ▶</button>
       </header>
       <main id="main">
         <div id="board"></div>
