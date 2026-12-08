@@ -1,10 +1,10 @@
 // Offline support: the app shell is cached on first visit; afterwards the game
 // works without a network. Each build has its own cache name, so an update
 // replaces the old files on the next visit.
-const CACHE = "melyjarok-c84401124e";
+const CACHE = "melyjarok-f442b9289b";
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", ...["./assets/index-CKBNB8gj.js","./assets/index-yZfOGtoW.css"]])));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", ...["./assets/index-DoU4aVZm.js","./assets/index-i4vKUTnL.css"]])));
   self.skipWaiting();
 });
 
