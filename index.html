@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#14121a" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Mélyjárók</title>
+    <meta name="claude:search" content="A playable prototype of a turn-based cooperative fantasy dungeon crawler. Players take turns moving heroes across a grid of cave tiles, explore new tiles, and fight monsters with d20 attack powers. Simple top-down placeholder graphics with coloured tokens, for PC and tablet." />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icon-192.png" />
+    <script type="module" crossorigin src="./assets/index-CKBNB8gj.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-yZfOGtoW.css">
+  </head>
+  <body>
+    <div id="app">
+      <header id="hud">
+        <div id="info"><div id="status">Betöltés…</div><div id="hint"></div></div>
+        <button id="new-game" type="button">Menü</button>
+        <button id="rules-btn" type="button">Szabályok</button>
+        <button id="end-phase" type="button">Szakasz vége ▶</button>
+      </header>
+      <main id="main">
+        <div id="board"></div>
+        <aside id="side">
+          <section id="goal" hidden></section>
+          <section id="hero-card"></section>
+          <section id="powers"></section>
+          <section id="items"></section>
+          <section id="monster-card" hidden></section>
+          <section id="log-wrap"><h3>Napló</h3><ol id="log"></ol></section>
+        </aside>
+      </main>
+      <div id="banner" hidden></div>
+      <div id="setup" hidden></div>
+      <div id="rules" hidden>
+        <div class="card rules-card">
+          <button id="rules-close" type="button" aria-label="Bezárás">✕</button>
+          <h2>Hogyan zajlik egy kör?</h2>
+          <p>A játékosok felváltva jönnek. Minden kör három szakaszból áll.</p>
+          <h3>1. Hős szakasz</h3>
+          <p>Két mozgás, vagy mozgás és támadás (bármilyen sorrendben). Támadás után még léphetsz egyet, például fedezékbe. Támadás helyett hatástalaníthatsz csapdát a lapkádon, vagy használhatsz Tűzpalackot. Ingyen: ajtó nyitása/zárása, fáklya átadása, gyógyító tárgyak.</p>
+          <h3>2. Felderítő szakasz</h3>
+          <p>Ha a hős egy felfedezetlen perem (sárga csík) mellett áll, új lapka kerül le, és rá <b>egy szörnyet kell húzni</b>. Ezt a szörnyet az a játékos irányítja, aki lehúzta.</p>
+          <h3>3. Ellenség szakasz</h3>
+          <p><b>Találkozás-lapot kell húzni</b>, ha ebben a körben nem került le új lapka, vagy ha az új lapkán fekete háromszög van. 5 közös TP-ért semlegesíthetitek. A lap lehet esemény (pl. Rajtaütés: szörny jelenik meg a hős lapkáján) vagy csapda.</p>
+          <p>Utána <b>csak az aktív játékos saját szörnyei és csapdái</b> cselekszenek, abban a sorrendben, ahogy lehúzta őket. Az azonos nevű szörnyek együtt lépnek. Minden szörnykártyán szabálylista van: a szörny az első olyat hajtja végre, amelynek a feltétele teljesül. A napló kiírja, melyiket.</p>
+          <p><b>A csapda ott marad</b>, ahová lekerült, és annak a játékosnak minden Ellenség szakaszában újra támad, aki lehúzta, amíg valaki hatástalanítja.</p>
+          <h3>Kalandok</h3>
+          <p>Minden kalandnak saját célja és főellensége van. A kaland különleges lapkája a lapkapakli utolsó lapjai között lapul. Amikor előkerül, rajta jelenik meg a főellenség. A főellenség minden Ellenség szakaszban cselekszik, bárki is a soros játékos, és mindig ő lép elsőként. Egyes kalandokban a körök száma is korlátozott.</p>
+          <h3>Kör eleje</h3>
+          <p>A mérgezett hős 1 sebzést kap. A 0 életerővel kezdő hős Gyógyulás-zsetont használ. Ha nincs több zseton, a csapat elbukik.</p>
+          <h3>Tapasztalat és kincs</h3>
+          <p>A legyőzött szörnyek TP-je a közös kupacba kerül. Ha egy hős szörnyet győz le, húz egy kincset (körönként egyet), és a talált tárgy nála marad. <b>Csere:</b> szomszédos társsal adhattok át vagy cserélhettek tárgyat, egy mozgás helyett (falsarkon és zárt ajtón át nem). Természetes 20-as dobásnál, ha van 5 TP, a hős szintet léphet.</p>
+          <h3>Taktika</h3>
+          <ul>
+            <li><b>Rálátás:</b> falon, falsarkok között és zárt ajtón át nem lehet lőni.</li>
+            <li><b>Fedezék −2:</b> törmelék vagy falsarok a lövés vonalában (hősre és szörnyre is). Kék pajzs: itt nem látnak rád tisztán. A napló minden lövésnél kiírja a módosítókat, vagy azt, hogy tiszta volt a rálátás.</li>
+            <li><b>Magaslat (▲):</b> lövésnél +1, és 1 lapkával messzebbre.</li>
+            <li><b>Sötét lapka:</b> oda csak akkor lehet belőni, ha a fáklyás hős azon a lapkán áll.</li>
+            <li><b>Lövés közelharcban −2</b>, <b>közrefogás +1</b>, falsarkon át nincs közelharc.</li>
+            <li><b>Rövid íj</b> 1 lapkán túl −2, <b>hosszú íj</b> szomszédos célpontra −2.</li>
+            <li><b>Tereptárgyak:</b> a <b>törmelékre</b> (kőhalom) nem lehet rálépni, és fedezéket ad. A <b>szakadékra</b> (fekete mező) sem lehet rálépni, de át lehet látni és lőni felette, ezért fedezéket nem ad. A Pajzsütés belelökheti a szörnyet. A <b>fal</b> teljesen eltakar, a falsarok fedezéket ad.</li>
+            <li><b>Ajtó:</b> a szörny egy körébe telik betörni.</li>
+          </ul>
+        </div>
+      </div>
+      <div id="dialog" hidden><div class="card" id="dialog-card"></div></div>
+    </div>
+  </body>
+</html>
