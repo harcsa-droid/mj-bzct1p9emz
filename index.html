@@ -11,17 +11,18 @@
     <link rel="manifest" href="manifest.webmanifest" />
     <link rel="icon" href="icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="icon-192.png" />
-    <script type="module" crossorigin src="./assets/index-7GObnPZa.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-AN1JpneY.css">
+    <script type="module" crossorigin src="./assets/index-Bg8rC_4b.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-oK-JFiDQ.css">
   </head>
   <body>
     <div id="app">
       <header id="hud">
         <div id="info"><div id="status">Betöltés…</div><div id="hint"></div></div>
+        <div id="phases" aria-label="Szakaszok"><span data-p="hero">1 · Hős</span><span data-p="exploration">2 · Felfedezés</span><span data-p="villain">3 · Szörnyek</span></div>
         <button id="new-game" type="button">Menü</button>
         <button id="rules-btn" type="button">Szabályok</button>
         <button id="view-btn" type="button">2D nézet</button>
-        <button id="end-phase" type="button">Szakasz vége ▶</button>
+        <button id="end-phase" type="button">Tovább ▶</button>
       </header>
       <main id="main">
         <div id="board"></div>
@@ -37,12 +38,13 @@
         </aside>
       </main>
       <div id="banner" hidden></div>
+      <div id="phase-banner" hidden></div>
       <div id="setup" hidden></div>
       <div id="rules" hidden>
         <div class="card rules-card">
           <button id="rules-close" type="button" aria-label="Bezárás">✕</button>
           <h2>Hogyan zajlik egy kör?</h2>
-          <p>A játékosok felváltva jönnek. Minden kör három szakaszból áll.</p>
+          <p>A játékosok felváltva jönnek. Minden kör három szakaszból áll. A fejlécben kiemelve látszik, melyik szakasz tart. Ha a hősnek már nincs mit tennie, a játék magától továbblép (a gombon futó sáv mutatja); bármilyen más koppintás megállítja, ilyenkor a villogó gombbal léphetsz tovább. Az Ellenség szakasz lépésenként játszódik le: előbb látszik, ki cselekszik, aztán a mozgása, végül a támadása.</p>
           <h3>1. Hős szakasz</h3>
           <p>Két mozgás, vagy mozgás és támadás (bármilyen sorrendben). Támadás után még léphetsz egyet, például fedezékbe. Támadás helyett hatástalaníthatsz csapdát a lapkádon, vagy használhatsz Tűzpalackot. Ingyen: ajtó nyitása/zárása, fáklya átadása, gyógyító tárgyak.</p>
           <h3>2. Felderítő szakasz</h3>
