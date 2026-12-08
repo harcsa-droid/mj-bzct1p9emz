@@ -1,10 +1,10 @@
 // Offline support: the app shell is cached on first visit; afterwards the game
 // works without a network. Each build has its own cache name, so an update
 // replaces the old files on the next visit.
-const CACHE = "melyjarok-5acc04f46d";
+const CACHE = "melyjarok-2d6c9148ea";
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", ...["./assets/index-BdTJOBSi.js","./assets/index-Cqekj2U_.css","./models/Eyebrows_Female.glb","./models/Eyebrows_Regular.glb","./models/Female_Ranger.glb","./models/Hair_Beard.glb","./models/Hair_Long.glb","./models/Hair_SimpleParted.glb","./models/Imp.glb","./models/Male_Peasant.glb","./models/Male_Ranger.glb","./models/Puglin.glb","./models/Superhero_Female_FullBody.glb","./models/Superhero_Male_FullBody.glb","./models/anims.glb","./models/anims1.glb","./portraits/hero_dorgan.webp","./portraits/hero_hrolf.webp","./portraits/hero_mira.webp","./portraits/hero_tobbin.webp","./portraits/hero_veyra.webp"]])));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", ...["./assets/index-8nlqdkiK.js","./assets/index-pdF8oTLr.css","./models/Eyebrows_Female.glb","./models/Eyebrows_Regular.glb","./models/Female_Ranger.glb","./models/Hair_Beard.glb","./models/Hair_Long.glb","./models/Hair_SimpleParted.glb","./models/Imp.glb","./models/Male_Peasant.glb","./models/Male_Ranger.glb","./models/Puglin.glb","./models/Superhero_Female_FullBody.glb","./models/Superhero_Male_FullBody.glb","./models/anims.glb","./models/anims1.glb","./portraits/hero_dorgan.webp","./portraits/hero_hrolf.webp","./portraits/hero_mira.webp","./portraits/hero_tobbin.webp","./portraits/hero_veyra.webp"]])));
   self.skipWaiting();
 });
 
