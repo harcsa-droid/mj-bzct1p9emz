@@ -11,8 +11,8 @@
     <link rel="manifest" href="manifest.webmanifest" />
     <link rel="icon" href="icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="icon-192.png" />
-    <script type="module" crossorigin src="./assets/index-BKxTUUrJ.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BQKIAVOX.css">
+    <script type="module" crossorigin src="./assets/index-CKwOkrda.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BynErSAC.css">
   </head>
   <body>
     <div id="app">
@@ -20,11 +20,12 @@
         <div id="info"><div id="status">Betöltés…</div><div id="hint"></div></div>
         <div id="hud-ctrl">
           <div id="phases" aria-label="Szakaszok"><span data-p="hero">1 · Hős</span><span data-p="exploration">2 · Felfedezés</span><span data-p="villain">3 · Szörnyek</span></div>
-          <button id="sound-btn" type="button" title="Hang és zene" aria-label="Hang és zene">🔊</button>
+          <button id="sound-btn" type="button" title="Hang, zene, kockadobás" aria-label="Hang, zene, kockadobás">🔊</button>
           <div id="sound-pop" hidden>
             <label>Effektek <input id="snd-sfx" type="range" min="0" max="1" step="0.05" /></label>
             <label>Zene <input id="snd-music" type="range" min="0" max="1" step="0.05" /></label>
             <label class="mute"><input id="snd-mute" type="checkbox" /> Némítás</label>
+            <label class="mute"><input id="dice-on" type="checkbox" /> Kockadobás animáció (3D)</label>
           </div>
           <button id="new-game" type="button">Menü</button>
           <button id="rules-btn" type="button">Szabályok</button>
@@ -58,6 +59,7 @@
             <li><b>Tableten:</b> egy ujjal húzva mozgatod a térképet, koppintással lépsz vagy támadsz. Két ujjal: széthúzva nagyítasz, csavarva körbeforgatod a pályát, két ujjal együtt fel-le húzva dönthető a nézet.</li>
             <li><b>Gépen:</b> bal egérgombbal húzva mozgatod, a görgővel nagyítasz, jobb egérgombbal húzva forgatod és döntöd. Q és E: forgatás 45°-kal, R: alapnézet.</li>
             <li><b>Hang (🔊 a felső sávban):</b> külön hangerő az effekteknek és a zenének, és némítás. A hang az első koppintás után indul (a böngészők csak ekkor engedik). Minden hangot a játék maga állít elő, nincs letöltendő hangfájl.</li>
+            <li><b>Kockadobás:</b> minden d20-as dobásnál (támadás, csapda, olajfolt, méreg, üres terem) a játék megáll egy pillanatra, és a kocka begurul a pályára. Fölötte látszik, mire dobtál, a számolás és az eredmény. Jó dobásnál arany fénybe borul, rossznál elnyeli a sötétség. Koppintással átugorható, és a 🔊 menüben kikapcsolható.</li>
             <li><b>Iránytű (balra lent):</b> mutatja, merre van észak; rákoppintva visszaáll az alapnézet.</li>
           </ul>
           <h3>1. Hős szakasz</h3>
