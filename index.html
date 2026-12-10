@@ -11,7 +11,7 @@
     <link rel="manifest" href="manifest.webmanifest" />
     <link rel="icon" href="icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="icon-192.png" />
-    <script type="module" crossorigin src="./assets/index-8nZWc1tr.js"></script>
+    <script type="module" crossorigin src="./assets/index-qO33jHew.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-BB6YqgHl.css">
   </head>
   <body>
@@ -63,7 +63,9 @@
             <li><b>Iránytű (balra lent):</b> mutatja, merre van észak; rákoppintva visszaáll az alapnézet.</li>
           </ul>
           <h3>1. Hős szakasz</h3>
-          <p>Két mozgás, vagy mozgás és támadás (bármilyen sorrendben). Támadás után még léphetsz egyet, például fedezékbe. Támadás helyett hatástalaníthatsz csapdát a lapkádon, vagy használhatsz Tűzpalackot. Ingyen: ajtó nyitása/zárása, fáklya átadása, gyógyító tárgyak.</p>
+          <p>Két mozgás, vagy mozgás és támadás (bármilyen sorrendben). Támadás után még léphetsz egyet, például fedezékbe. Támadás helyett hatástalaníthatsz csapdát a lapkádon, használhatsz Tűzpalackot, vagy elhajíthatod a nálad lévő hordót.</p>
+          <p><b>Kis akció:</b> a támadás és a mozgás mellé körönként egy kis akció is jár: <b>lökés</b>, hordó <b>felvétele</b> vagy <b>letétele</b>, <b>fáklya eldobása</b> vagy <b>olaj meggyújtása</b>, ital vagy más tárgy használata, <b>csere</b>. Így egy körben például meggyújthatod az olajat, és utána még támadhatsz is. A hős lapján látszik, hogy az akció és a kis akció megvan-e még.</p>
+          <p>Ingyen: ajtó nyitása/zárása, fáklya átadása, csapórács-kar.</p>
           <h3>2. Felderítő szakasz</h3>
           <p>Ha a hős egy felfedezetlen perem (sárga csík) mellett áll, új lapka kerül le, és rá <b>egy szörnyet kell húzni</b>. Ezt a szörnyet az a játékos irányítja, aki lehúzta.</p>
           <p><b>Üres terem:</b> új lapkánál a játék dob egy d20-ast. 1–4 esetén (20%) a terem üres, nem kerül rá szörny. Ha a lapkán fekete háromszög van, a találkozás-lapot ilyenkor is húzni kell. A napló kiírja a dobást.</p>
@@ -79,9 +81,9 @@
           <h3>Nehézség és Gyógyulás-zsetonok</h3>
           <p>A kaland alap zsetonszámához minden további hős után +1 jár (egyedül játszva is +1), mert több hős több szörnyet húz. <b>Könnyű:</b> +2 zseton, a főellenség −2 ÉP, a szörnyek támadása −1. <b>Nehéz:</b> −1 zseton, a főellenség +2 ÉP, a szörnyek támadása +1. Az időkorlátos kalandban egyedül 6 körrel több idő jár.</p>
           <h3>Kör eleje</h3>
-          <p>A mérgezett hős 1 sebzést kap. A 0 életerővel kezdő hős Gyógyulás-zsetont használ. Ha nincs több zseton, a csapat elbukik.</p>
+          <p>A mérgezett hős 1 sebzést kap, az égő hős is 1 sebzést kap. Az elesett hős feláll, ez 1 mozgásába kerül. A 0 életerővel kezdő hős Gyógyulás-zsetont használ. Ha nincs több zseton, a csapat elbukik.</p>
           <h3>Tapasztalat és kincs</h3>
-          <p>A legyőzött szörnyek TP-je a közös kupacba kerül. Ha egy hős szörnyet győz le, húz egy kincset (körönként egyet), és a talált tárgy nála marad. <b>Csere:</b> szomszédos társsal adhattok át vagy cserélhettek tárgyat, egy mozgás helyett (falsarkon és zárt ajtón át nem). Természetes 20-as dobásnál, ha van 5 TP, a hős szintet léphet.</p>
+          <p>A legyőzött szörnyek TP-je a közös kupacba kerül. Ha egy hős szörnyet győz le, húz egy kincset (körönként egyet), és a talált tárgy nála marad. <b>Csere:</b> szomszédos társsal adhattok át vagy cserélhettek tárgyat, kis akcióként (falsarkon és zárt ajtón át nem). Természetes 20-as dobásnál, ha van 5 TP, a hős szintet léphet.</p>
           <h3>Online játék</h3>
           <p>A Menüben szobát nyithatsz, vagy kóddal beléphetsz egy másik játékos szobájába. A házigazda választja a kalandot és a hősöket. Mindenki kiválasztja, melyik hőst viszi, és egy eszközön több hős is lehet. A szabályok ugyanazok, mint a helyi játékban.</p>
           <p>Csak az léphet, akinek a hőse soron van, a szintlépésről pedig a hős gazdája dönt. A többiek élőben látják a táblát és a naplót. A lépés akkor számít megtörténtnek, amikor a szoba visszaigazolja, ezért mindenkinél ugyanabban a sorrendben történik minden.</p>
@@ -89,11 +91,12 @@
           <h3>Taktika</h3>
           <ul>
             <li><b>Rálátás:</b> falon, falsarkok között és zárt ajtón át nem lehet lőni.</li>
-            <li><b>Fedezék −2:</b> törmelék vagy falsarok a lövés vonalában (hősre és szörnyre is). Kék pajzs: itt nem látnak rád tisztán. A napló minden lövésnél kiírja a módosítókat, vagy azt, hogy tiszta volt a rálátás.</li>
-            <li><b>Magaslat (▲):</b> lövésnél +1, és 1 lapkával messzebbre.</li>
+            <li><b>Előny és hátrány:</b> a jó vagy rossz helyzet nem ±1/±2-t ad, hanem két d20-szal dobsz: előnynél a jobbik, hátránynál a rosszabbik számít. Ha egyszerre van előnyöd és hátrányod, kioltják egymást, és egy kockával dobsz. A napló kiírja mindkét kockát.</li>
+            <li><b>Fedezék (hátrány):</b> törmelék vagy falsarok a lövés vonalában (hősre és szörnyre is). Kék pajzs: itt nem látnak rád tisztán. A napló minden lövésnél kiírja a módosítókat, vagy azt, hogy tiszta volt a rálátás.</li>
+            <li><b>Magaslat (▲):</b> lövésnél előny, és 1 lapkával messzebbre.</li>
             <li><b>Sötét lapka:</b> oda csak akkor lehet belőni, ha a fáklyás hős azon a lapkán áll.</li>
-            <li><b>Lövés közelharcban −2</b>, <b>közrefogás +1</b>, falsarkon át nincs közelharc.</li>
-            <li><b>Rövid íj</b> 1 lapkán túl −2, <b>hosszú íj</b> szomszédos célpontra −2.</li>
+            <li><b>Lövés közelharcban: hátrány</b>, <b>közrefogás: előny</b>, falsarkon át nincs közelharc.</li>
+            <li><b>Rövid íj</b> 1 lapkán túl hátrány, <b>hosszú íj</b> szomszédos célpontra hátrány.</li>
             <li><b>Tereptárgyak:</b> a <b>törmelékre</b> (kőhalom) nem lehet rálépni, és fedezéket ad. A <b>szakadékra</b> (fekete mező) sem lehet rálépni, de át lehet látni és lőni felette, ezért fedezéket nem ad. A Pajzsütés belelökheti a szörnyet. A <b>fal</b> teljesen eltakar, a falsarok fedezéket ad.</li>
           </ul>
           <h3>Mozgás</h3>
@@ -105,15 +108,33 @@
             <li><b>Közelharci zóna:</b> aki ellenfél melletti mezőre lép, annak ott véget ér a mozgása (hősnek és szörnynek is). Egy hős így eltorlaszolhat egy átjárót. Ellépni szabad.</li>
             <li><b>Nehéz terep (kék, víz és laza kő):</b> rálépni 2 mozgáspontba kerül.</li>
             <li><b>Ajtó:</b> új lapka felfedezésekor d20: 9+ esetén ajtó kerül a lapka bejáratára (kőkeret, nyitott ajtószárny). Mellette állva ingyen becsukhatod vagy kinyithatod. A csukott ajtón nem lehet átmenni és átlőni. A szörny odamegy, és betöri; ezzel véget ér a köre. A betört ajtón abban a szörnyszakaszban se ő, se más szörny nem jön át és nem támad át, csak a következőben.</li>
-            <li><b>Lökés:</b> a Pajzsütés (Dorgan, törpe harcos) találat esetén egy mezővel hátrébb löki a szörnyet. Szakadékba lökve lezuhan, gombatelepre lökve 1 sebzést kap, olajra lökve megcsúszhat.</li>
+            <li><b>Lökés (kis akció):</b> bármelyik hős meglökheti a mellette álló szörnyet. d20 + a hős lökőereje (Dorgan és Hrolf +3, Veyra +1) legalább 10 + a szörny súlya (a szörnylapon „Lökéshez”) kell. Siker esetén egy mezőt csúszik, egyenesen tőled elfelé: szakadékba lökve lezuhan (a főellenség csak a szélén kapaszkodik meg: 2 sebzés, elesik), olajra lökve megcsúszhat, tűzbe lökve meggyullad, gombatelepre lökve 1 sebzést kap. Ha fal, ajtó vagy más figura állja útját, elesik. A Pajzsütés találatkor ingyen is meglöki.</li>
+          </ul>
+          <h3>Állapotok</h3>
+          <p>Rövid állapotok hősön és szörnyön is. A figura címkéjén és a naplóban látszanak.</p>
+          <ul>
+            <li><b>⤓ Elesett:</b> közelharcban előnnyel, távolról hátránnyal lehet eltalálni, ő maga hátránnyal támad. A hős a köre elején feláll, ez 1 mozgásába kerül; a szörny a következő aktiválásakor áll fel, és akkor csak fele annyit léphet. Lökés, robbanás és leomló mennyezet okozza.</li>
+            <li><b>≋ Megtántorodott:</b> az első támadás ellene előnnyel megy, utána elmúlik.</li>
+            <li><b>✷ Vakított:</b> a következő támadásai hátránnyal mennek.</li>
+            <li><b>🔥 Ég:</b> a tűz meggyújtja: a köre elején 1 sebzést kap, 2 körig. Víz eloltja.</li>
+            <li><b>💧 Nedves:</b> aki sekély vízbe lép, 2 körig nedves. Nem gyullad meg, és az első tűz csak elgőzölögteti rajta a vizet.</li>
+          </ul>
+          <h3>Hősök együttműködése</h3>
+          <ul>
+            <li><b>Dorgan – Pajzsütés:</b> megtántorítja a szörnyet, így a társa előnnyel üthet rá.</li>
+            <li><b>Veyra – Holdfénypenge:</b> elvakítja a szörnyet, így hátránnyal támad.</li>
+            <li><b>Hrolf – Széles suhintás:</b> akit eltalál, földre dönti. A Tomboló csapások +1-et sebeznek elesett, megtántorodott vagy vakított szörnyre.</li>
+            <li><b>Tobbin – Tőrdöfés, Hátbaszúrás:</b> +1 sebzés, ha a szörny elesett, megtántorodott, vakított, vagy közre van fogva.</li>
+            <li><b>Mira – Tüzes nyíl:</b> íjával támadás helyett messziről meggyújthat egy olajfoltot.</li>
           </ul>
           <h3>Pályaelemek</h3>
           <p>Új lapka felfedezésekor a játék dob egy d20-ast, és 11+ esetén egy pályaelem kerül a lapkára. Minden elem a hősökre és a szörnyekre egyformán hat. A gombok a hős lapján jelennek meg, ha elérsz egy elemet.</p>
           <ul>
             <li><b>Lőporos hordó:</b> támadás helyett szétverheted, vagy távolsági képességgel (íj, dobás, varázslat) annak hatótávján belülről, rálátással rá is lőhetsz („Rálövés” gomb). Felrobban: a körülötte lévő 3×3 mezőn mindenki 2 sebzést kap, és a többi hordó, olaj, gomba és repedt mennyezet is begyullad (láncreakció). Amíg áll, fedezéket ad, és nem lehet rálépni.</li>
             <li><b>Olajos hordó:</b> ha eltörik, 3×3-as olajfolt folyik ki. Aki olajra lép, dob egy d20-ast: 1–9 esetén elcsúszik, a mozgása véget ér, és kimarad a következő köréből. A szörny kihagyja a következő lépését.</li>
-            <li><b>Égő olaj:</b> a fáklyás hős támadás helyett meggyújthatja a mellette lévő olajat (a Tűzpalack is meggyújtja). Az egész folt 2 körig ég. Aki benne áll vagy belelép, 1 sebzést kap.</li>
-            <li><b>Fáklyadobás:</b> a fáklyás hős támadás helyett legfeljebb 3 mezőre eldobhatja a fáklyát, ha rálát a célra (narancs keretes mezők). Olajra esve az egész folt lángra kap. A fáklya a földön marad, és bevilágítja a lapkáját; aki rálép, felveszi. Addig senkinél nincs fény.</li>
+            <li><b>Égő olaj:</b> a fáklyás hős kis akcióként meggyújthatja a mellette lévő olajat (a Tűzpalack és Mira tüzes nyila is meggyújtja). Az egész folt 2 körig ég. Aki benne áll vagy belelép, 1 sebzést kap, és meggyullad.</li>
+            <li><b>Hordók cipelése:</b> a szomszédos lőporos vagy olajos hordót kis akcióként felveheted. Cipelve nem támadhatsz, de viheted, kis akcióként leteheted, vagy támadás helyett legfeljebb 3 mezőre, rálátással elhajíthatod. A lőporos hordó épen landol (utána rá lehet lőni), az olajos szétreped. Vigyázz: ha a cipelő hőst tűz vagy robbanás éri, vagy egy lövész eltalálja, a hordó nála robban.</li>
+            <li><b>Fáklyadobás:</b> a fáklyás hős kis akcióként legfeljebb 3 mezőre eldobhatja a fáklyát, ha rálát a célra (narancs keretes mezők). Olajra esve az egész folt lángra kap. A fáklya a földön marad, és bevilágítja a lapkáját; aki rálép, felveszi. Addig senkinél nincs fény.</li>
             <li><b>Terjedő tűz:</b> az égő olaj mellett álló lőporos hordó felrobban, az olajos hordó szétreped és az olaja is meggyullad, a gombatelep spórafelhőt ereget.</li>
             <li><b>A szörnyek kerülik a tüzet:</b> égő mezőre csak akkor lépnek, ha máshogy nem jutnak közelebb. A lángfal így feltartja őket.</li>
             <li><b>Repedt mennyezet:</b> támadás helyett ledönthető, ha mellette állsz. Aki alatta áll, 3 sebzést kap. Ha üres marad a mező, törmelék lesz a helyén (fedezék, nem lehet rálépni).</li>
@@ -130,6 +151,7 @@
             <li><b>Hívó</b> (Kürtös goblin): az első lépése helyett megfújja a kürtjét. Ha a következő Ellenség szakaszáig életben marad, erősítés érkezik mellé a szörnypakliból. Őt érdemes elsőként leszedni.</li>
             <li><b>Falka</b> (Barlangi patkányraj): ketten bújnak elő. Támadásnál +1 minden további falkatagért, amely ugyanazon hős mellett áll.</li>
             <li><b>Őrző</b> (Rúnakő-őr): soha nem mozdul, és ellökni sem lehet. Ha mellé lépsz, erősen üt. Aki legyőzi, a szokásos kincs mellé még egyet húz.</li>
+            <li><b>Ravasz szörnyek:</b> a szörnyek is használják a pályát. A lövész támadás helyett rálő a lőporos hordóra, ha mellette hős áll (és szörny nem), vagy a hordót cipelő hősre lő. A közelharcos szörny megpróbálja szakadékba vagy égő olajba lökni a hőst, ha az a szélén áll, és mögötte ott a mélység vagy a tűz (d20 + a szörny súlya legalább 10 + a hős lökőereje). A szakadék szélén a hős megkapaszkodik: 2 sebzés, elesik. Ne állj a szakadék vagy a tűz szélén úgy, hogy a szörny a túloldalon van!</li>
           </ul>
           <h3>Hangok és készítők</h3>
           <p>A hangeffektek, a zene és a hangulati háttérhangok mesterséges intelligenciával készültek (Stable Audio, Stability AI Community License). Ahol egy hangfájl még nem töltődött be, a játék saját, szintetizált hangja szól. <b>Powered by Stability AI</b>. A sztoriképernyők narrációja ElevenLabs-szal készült (Erik hangja); a narrátor a képre koppintva vagy továbblépéskor elhallgat, hangereje a Beállításokban állítható.</p>
