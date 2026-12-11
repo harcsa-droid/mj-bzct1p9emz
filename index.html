@@ -11,8 +11,8 @@
     <link rel="manifest" href="manifest.webmanifest" />
     <link rel="icon" href="icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="icon-192.png" />
-    <script type="module" crossorigin src="./assets/index-BBqra6PN.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-vKmNYkcC.css">
+    <script type="module" crossorigin src="./assets/index-Cp3MsEOr.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DFBOEbLe.css">
   </head>
   <body>
     <div id="app">
@@ -79,7 +79,7 @@
           <p>A három kaland egy történetet mesél el. A fejezetek sorban nyílnak meg: a következő csak akkor, ha az előzőt megnyertétek. Vereség után a fejezet újrajátszható, a kampány nem vész el. Minden fejezet bevezetővel indul, a főellenség felbukkanásakor és a fejezet végén újabb történetrész jön; ezeket a Kampánynaplóban bármikor újraolvashatjátok.</p>
           <p><b>Öröklés:</b> a fejezet megnyerése után minden hős viszi a következő fejezetbe az elért szintjét és <b>egy</b> választott tárgyát. A tárgy kikerül a kincspakliból. A kampány haladása ebben a böngészőben marad; a Játékkód kampányjátéknál a haladást is átviszi a másik eszközre. A kampány egyelőre egy eszközön, felváltva játszható.</p>
           <h3>Nehézség és Gyógyulás-zsetonok</h3>
-          <p>A kaland alap zsetonszámához minden további hős után +1 jár (egyedül játszva is +1), mert több hős több szörnyet húz. <b>Könnyű:</b> +2 zseton, a főellenség −2 ÉP, a szörnyek támadása −1. <b>Nehéz:</b> −1 zseton, a főellenség +2 ÉP, a szörnyek támadása +1. Az időkorlátos kalandban egyedül 6 körrel több idő jár.</p>
+          <p>A kaland alap zsetonszámához minden további hős után +1 jár (egyedül játszva is +1), mert több hős több szörnyet húz. <b>Könnyű:</b> +2 zseton, a főellenség −2 ÉP, a szörnyek támadása −1. <b>Nehéz:</b> −1 zseton, a főellenség +2 ÉP, a szörnyek támadása +1. Az időkorlátos kalandban egyedül 9 körrel több idő jár. Minden kaland a hősök számához igazodik: egyedül, ketten vagy hárman játszva másképp alakul, hány terem üres, hány szörnycsoport vár egy teremben, mennyi életereje van a főellenségnek, és milyen gyorsan telik a figyelem-sáv.</p>
           <h3>Kör eleje</h3>
           <p>A mérgezett hős 1 sebzést kap, az égő hős is 1 sebzést kap. Az elesett hős feláll, ez 1 mozgásába kerül. A 0 életerővel kezdő hős Gyógyulás-zsetont használ. Ha nincs több zseton, a csapat elbukik.</p>
           <h3>Tapasztalat és kincs</h3>
@@ -149,11 +149,13 @@
           <h3>Szörnyek</h3>
           <ul>
             <li><b>Riadó:</b> az új lapkán felbukkanó szörny az első Ellenség szakaszában csak felriad: nem lép és nem támad. Van egy teljes köröd reagálni (hátrálni, fedezékbe állni, ajtót zárni, őrt állni). (A Rajtaütés-lap szörnye kivétel: az azonnal támad.)</li>
-            <li><b>Lesben álló</b> (Kőbőrű leső): rejtve kerül le, csak egy <b>?</b> jel látszik, és nem lehet megtámadni. Aki mellé lép, arra előugrik, és +2-vel (meglepetés) támad. A <b>fáklyás hős</b> biztonságosan leleplezi, ha a lapkájára vagy mellé lép. Ki is lehet kerülni.</li>
+            <li><b>Gondolkodó szörnyek:</b> a szörnyek nem kártyasort követnek, hanem minden lépésük előtt mérlegelnek: kit érnek el, ki sebesült, ki áll fedezék nélkül, hol veszélyes megállni. Sebesülten óvatosabbak, körbezárják a hőst, nem állnak a saját lövészeik útjába, és arra haragszanak, aki megsebezte őket. Hogy mit miért tesz, azt a napló mindig leírja. A fajták saját trükkjeit a szörnylap mutatja (koppints a szörnyre). Könnyű fokozaton kapkodóbbak, Nehézen hidegfejűek.</li>
+            <li><b>Lebegők</b> (Lidércfény, Ködkirálynő): átszállnak a szakadék, a ledőlt oszlop, a ládák és a hordók fölött, amit a többieknek meg kell kerülniük. Nem csúsznak el az olajon, és nem lehet őket a mélybe lökni.</li>
+            <li><b>Lesben álló</b> (Kőbőrű leső): rejtve kerül le, csak egy <b>?</b> jel látszik, és nem lehet megtámadni. Aki mellé lép, arra előugrik, és +2-vel (meglepetés) támad, de csak ha a hős magányos vagy sebesült: ha a társai közel vannak, hagyja elmenni, és később átoson egy jobb rejtekhelyre. A <b>fáklyás hős</b> biztonságosan leleplezi, ha a lapkájára vagy mellé lép. Ki is lehet kerülni.</li>
             <li><b>Hátráló lövész</b> (Parittyás kobold): ha mellé lépsz, elhátrál (legfeljebb 2 mezőt) oda, ahonnan még rád lát, lehetőleg fedezék mögé, és onnan lő.</li>
-            <li><b>Hívó</b> (Kürtös goblin): az első lépése helyett megfújja a kürtjét. Ha a következő Ellenség szakaszáig életben marad, erősítés érkezik mellé a szörnypakliból. Őt érdemes elsőként leszedni.</li>
+            <li><b>Hívó</b> (Kürtös goblin): az első lépésében elbújik a hősök szeme elől, és megfújja a kürtjét. Ha a következő Ellenség szakaszáig életben marad, erősítés érkezik a szörnypakliból, a hősök háta mögé. Őt érdemes elsőként leszedni.</li>
             <li><b>Falka</b> (Barlangi patkányraj): ketten bújnak elő. Támadásnál +1 minden további falkatagért, amely ugyanazon hős mellett áll.</li>
-            <li><b>Őrző</b> (Rúnakő-őr): soha nem mozdul, és ellökni sem lehet. Ha mellé lépsz, erősen üt. Aki legyőzi, a szokásos kincs mellé még egyet húz.</li>
+            <li><b>Őrző</b> (Rúnakő-őr): soha nem mozdul, és ellökni sem lehet. Ha mellé lépsz, erősen üt; ha ketten vagy többen álltok mellette, rúnalöketet bocsát ki, ami mindenkit ellök és megsebez. Aki legyőzi, a szokásos kincs mellé még egyet húz.</li>
             <li><b>Ravasz szörnyek:</b> a szörnyek is használják a pályát. A lövész támadás helyett rálő a lőporos hordóra, ha mellette hős áll (és szörny nem), vagy a hordót cipelő hősre lő. A közelharcos szörny megpróbálja szakadékba vagy égő olajba lökni a hőst, ha az a szélén áll, és mögötte ott a mélység vagy a tűz (d20 + a szörny súlya legalább 10 + a hős lökőereje). A szakadék szélén a hős megkapaszkodik: 2 sebzés, elesik. Ne állj a szakadék vagy a tűz szélén úgy, hogy a szörny a túloldalon van!</li>
           </ul>
           <h3>Hangok és készítők</h3>
