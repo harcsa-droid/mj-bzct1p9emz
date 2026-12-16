@@ -1,0 +1,49 @@
+{
+ "name": "Kill_Dorgan_A",
+ "fps": 30.0,
+ "markers": {
+  "windup": 0.16666666666666666,
+  "contact": 0.6,
+  "contact2": 0.8666666666666667,
+  "land": 1.7,
+  "end": 2.3666666666666667
+ },
+ "rigs": {
+  "hero": {
+   "action": "Kill_Dorgan_A_hero",
+   "frames": [
+    1.0,
+    72.0
+   ],
+   "file": "Kill_Dorgan_A_hero.glb",
+   "rigLocation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rigScale": [
+    1.3806734085083008,
+    1.3806734085083008,
+    1.3806732892990112
+   ]
+  },
+  "victim": {
+   "action": "Kill_Dorgan_A_victim",
+   "frames": [
+    1.0,
+    72.0
+   ],
+   "file": "Kill_Dorgan_A_victim.glb",
+   "rigLocation": [
+    0.0,
+    -1.6129032373428345,
+    0.0
+   ],
+   "rigScale": [
+    1.200586199760437,
+    1.200586199760437,
+    1.2005860805511475
+   ]
+  }
+ }
+}
