@@ -1,0 +1,45 @@
+{
+ "name": "Kill_Mira_A",
+ "fps": 30.0,
+ "markers": {
+  "HIT": 1.6333333333333333
+ },
+ "rigs": {
+  "hero": {
+   "action": "Kill_Mira_A_hero",
+   "frames": [
+    1.0,
+    72.0
+   ],
+   "file": "Kill_Mira_A_hero.glb",
+   "rigLocation": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "rigScale": [
+    1.7008309364318848,
+    1.7008309364318848,
+    1.7008306980133057
+   ]
+  },
+  "victim": {
+   "action": "Kill_Mira_A_victim",
+   "frames": [
+    1.0,
+    106.0
+   ],
+   "file": "Kill_Mira_A_victim.glb",
+   "rigLocation": [
+    0.0,
+    -3.0,
+    0.0
+   ],
+   "rigScale": [
+    1.5507574081420898,
+    1.5507574081420898,
+    1.5507571697235107
+   ]
+  }
+ }
+}
