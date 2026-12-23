@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#14121a" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Mélysötét – Jégterem teszt</title>
+    <meta name="claude:search" content="A playable prototype of a turn-based cooperative fantasy dungeon crawler. Players take turns moving heroes across a grid of cave tiles, explore new tiles, and fight monsters with d20 attack powers. Simple top-down placeholder graphics with coloured tokens, for PC and tablet." />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="icon-192.png" />
+    <script>
+if(location.pathname.endsWith('/jegterem.html')){
+  const memory = new Map([['melyjarok.save.v1', JSON.stringify({"v":1,"savedAt":1798009678297,"party":["hero_dorgan","hero_veyra"],"state":{"version":1,"rng":{"seed":44,"s":1887930754},"turn":1,"activePlayer":0,"playerCount":2,"phase":"hero","heroes":[{"defId":"hero_dorgan","playerIndex":0,"pos":{"x":4,"y":8},"hp":10,"maxHp":10,"ac":18,"speed":5,"surgeValue":5,"level":1,"conditions":[],"powers":["p_notched_axe","p_shield_bash","p_mountain_split"],"usedPowers":[],"items":[]},{"defId":"hero_veyra","playerIndex":1,"pos":{"x":6,"y":8},"hp":10,"maxHp":10,"ac":17,"speed":7,"surgeValue":5,"level":1,"conditions":[],"powers":["p_moonblade","p_twin_cut","p_blade_storm"],"usedPowers":[],"items":[]}],"monsters":[],"nextUid":8,"monsterDeck":["m_sporeling","m_rune_warden","m_deepwolf","m_deepwolf","m_rustfang","m_rat_swarm","m_rat_swarm","m_sporeling","m_horn_goblin","m_rustfang","m_horn_goblin","m_lurker","m_wisp","m_slinger","m_lurker","m_shade_archer","m_rustfang","m_slinger","m_shade_archer","m_stonebeetle","m_stonebeetle","m_wisp"],"monsterDiscard":[],"xpPile":[],"encounterDeck":["e_ambush","e_exhaustion","e_toxic_mist","e_falling_rocks","e_whispers","e_ambush","e_frenzy","e_toxic_mist","e_whispers","e_falling_rocks","e_sticky_threads"],"encounterDiscard":[],"treasureDeck":["i_mithril_shirt","i_waking_root","i_healing_draught","f_second_wind","f_lost_herbs","i_healing_draught","i_swift_boots","i_healing_draught","f_hidden_cache","f_hidden_cache","i_fire_flask","i_whetstone","i_antidote","i_fire_flask"],"treasureDiscard":[],"traps":[],"objects":[{"uid":3,"kind":"crack","pos":{"x":7,"y":3}},{"uid":4,"kind":"powderKeg","pos":{"x":6,"y":5}},{"uid":5,"kind":"crack","pos":{"x":6,"y":6}},{"uid":6,"kind":"crack","pos":{"x":3,"y":9}},{"uid":7,"kind":"chest","pos":{"x":9,"y":9},"chest":"plain","rarity":1}],"pending":[],"tiles":[{"tileId":"b09_collapsed_gallery","tx":0,"ty":0,"rot":0,"layout":["############","#.M....O...#","#..OO......#","#..........#","#.O.....OO.#","............","............","#OO.......O#","#....O.....#","#..........#","#..........#","#####..#####"],"triangle":"black","dark":true}],"tileDeck":["b14_prison","b17_crystal_cavern","b11_old_smithy","b06_mine_rails","bx_mist_mirror","b01_fountain_hall"],"heroTurn":{"moves":0,"attacked":false},"exploration":null,"healingSurges":6,"rules":["lineOfSight","cover","elevation","darkness","rangedInMelee","flanking","bowRange","emptyRooms","alarm","zoc","difficultTerrain","mapObjects","doorways","torchThrow","fireSpread","fireAvoid","guard","bonusAction","advantage","conditions","shove","carry","monsterTactics","monsterAI","sharedMonsters","everyPhaseMonsters","perception","bigRooms","autoExplore","attention","hiddenTraps"],"difficulty":"normal","doors":[],"torch":0,"outcome":"playing","adventure":{"id":"a_mist","villainUid":null,"villainDefeated":false,"special":null,"rescued":false},"attention":0},"log":[]})],['mj-view','3d']]);
+  const demo = {getItem:k=>memory.get(k)??null,setItem:(k,v)=>memory.set(k,String(v)),removeItem:k=>memory.delete(k),clear:()=>memory.clear()};
+  Object.defineProperty(window,'localStorage',{value:demo,configurable:true});
+  window.addEventListener('DOMContentLoaded',()=>{
+    const button=document.getElementById('m-continue');
+    if(button && window.localStorage===demo) button.click();
+  },{once:true});
+}
+</script>
+<script>
+if(location.pathname.endsWith('/jegterem.html')){
+  const q=new URLSearchParams(location.search);
+  if(!q.has('meres')){q.set('meres','1');history.replaceState(null,'',location.pathname+'?'+q);}
+  window.addEventListener('DOMContentLoaded',()=>{
+    const q2=new URLSearchParams(location.search), old=q2.get('jeg')==='regi';
+    const bar=document.createElement('div');
+    bar.style.cssText='position:fixed;right:10px;top:236px;z-index:9999;display:flex;flex-direction:column;gap:8px';
+    const btn=(t,f)=>{const b=document.createElement('button');b.textContent=t;b.style.cssText='font:600 14px sans-serif;padding:8px 14px;border-radius:8px;border:1px solid #8ab;background:rgba(10,20,35,.85);color:#dff';b.onclick=f;bar.appendChild(b);};
+    btn(old?'Új jég mutatása':'Régi jég mutatása',()=>{const p=new URLSearchParams(location.search);if(old)p.delete('jeg');else p.set('jeg','regi');location.search=p;});
+    btn('Mérés ki/be',()=>{const p=new URLSearchParams(location.search);p.set('meres',p.get('meres')==='1'?'0':'1');location.search=p;});
+    document.body.appendChild(bar);
+  },{once:true});
+}
+</script>
+    <script type="module" crossorigin src="./assets/index-Dr6Huj2v.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CaaDTzEK.css">
+  </head>
+  <body>
+    <div id="app">
+      <header id="hud">
+        <div id="info"><div id="status">Betöltés…</div><div id="hint"></div></div>
+        <div id="hud-ctrl">
+          <div id="phases" aria-label="Szakaszok"><span data-p="hero">1 · Hős</span><span data-p="exploration">2 · Felfedezés</span><span data-p="villain">3 · Szörnyek</span></div>
+          <button id="sound-btn" type="button" title="Hang, zene, kockadobás" aria-label="Hang, zene, kockadobás">🔊</button>
+          <div id="sound-pop" hidden>
+            <label>Effektek <input id="snd-sfx" type="range" min="0" max="1" step="0.05" /></label>
+            <label>Zene <input id="snd-music" type="range" min="0" max="1" step="0.05" /></label>
+            <label class="mute"><input id="snd-mute" type="checkbox" /> Némítás</label>
+            <label class="mute"><input id="dice-on" type="checkbox" /> Kockadobás animáció (3D)</label>
+            <label class="mute"><input id="killcam-on" type="checkbox" /> Kivégző közelkép (3D)</label>
+          </div>
+          <button id="new-game" type="button">Menü</button>
+          <button id="rules-btn" type="button">Szabályok</button>
+          <button id="view-btn" type="button">2D nézet</button>
+          <button id="end-phase" type="button">Tovább ▶</button>
+        </div>
+      </header>
+      <main id="main">
+        <div id="board"></div>
+        <aside id="side">
+          <section id="party" hidden></section>
+          <section id="online" hidden></section>
+          <section id="goal" hidden></section>
+          <section id="hero-card"></section>
+          <section id="powers"></section>
+          <section id="items"></section>
+          <section id="monster-card" hidden></section>
+          <section id="log-wrap"><h3 id="log-toggle" role="button" tabindex="0" title="Napló megnyitása / bezárása">Napló <span class="lt-hint">teljes napló ▴</span></h3><ol id="log"></ol></section>
+        </aside>
+      </main>
+      <div id="banner" hidden></div>
+      <div id="phase-banner" hidden></div>
+      <div id="setup" hidden></div>
+      <div id="rules" hidden>
+        <div class="card rules-card">
+          <button id="rules-close" type="button" aria-label="Bezárás">✕</button>
+          <h2>Hogyan zajlik egy kör?</h2>
+          <p>A játékosok felváltva jönnek. Minden kör három szakaszból áll. A fejlécben kiemelve látszik, melyik szakasz tart. Ha a hősnek már nincs mit tennie, a játék magától továbblép (a gombon futó sáv mutatja); bármilyen más koppintás megállítja, ilyenkor a villogó gombbal léphetsz tovább. Az Ellenség szakasz lépésenként játszódik le: előbb látszik, ki cselekszik, aztán a mozgása, végül a támadása.</p>
+          <h3>Kezelés (3D nézet)</h3>
+          <ul>
+            <li><b>Tableten:</b> egy ujjal húzva mozgatod a térképet, koppintással lépsz vagy támadsz. Két ujjal: széthúzva nagyítasz, csavarva körbeforgatod a pályát, két ujjal együtt fel-le húzva dönthető a nézet.</li>
+            <li><b>Gépen:</b> bal egérgombbal húzva mozgatod, a görgővel nagyítasz, jobb egérgombbal húzva forgatod és döntöd. Q és E: forgatás 45°-kal, R: alapnézet.</li>
+            <li><b>Hang (🔊 a felső sávban):</b> külön hangerő az effekteknek és a zenének, és némítás. A hang az első koppintás után indul (a böngészők csak ekkor engedik). Minden hangot a játék maga állít elő, nincs letöltendő hangfájl.</li>
+            <li><b>Kockadobás:</b> minden d20-as dobásnál (támadás, csapda, olajfolt, méreg, üres terem) a játék megáll egy pillanatra, és a kocka begurul a pályára. Fölötte látszik, mire dobtál, a számolás és az eredmény. Jó dobásnál arany fénybe borul, rossznál elnyeli a sötétség. Koppintással átugorható, és a 🔊 menüben kikapcsolható.</li>
+            <li><b>Iránytű (balra lent):</b> mutatja, merre van észak; rákoppintva visszaáll az alapnézet.</li>
+          </ul>
+          <h3>1. Hős szakasz</h3>
+          <p>Két mozgás, vagy mozgás és támadás (bármilyen sorrendben). Támadás után még léphetsz egyet, például fedezékbe. Támadás helyett hatástalaníthatsz csapdát a lapkádon, használhatsz Tűzpalackot, vagy elhajíthatod a nálad lévő hordót.</p>
+          <p><b>Kis akció:</b> a támadás és a mozgás mellé körönként egy kis akció is jár: <b>lökés</b>, hordó <b>felvétele</b> vagy <b>letétele</b>, <b>fáklya eldobása</b> vagy <b>olaj meggyújtása</b>, ital vagy más tárgy használata, <b>csere</b>. Így egy körben például meggyújthatod az olajat, és utána még támadhatsz is. A hős lapján látszik, hogy az akció és a kis akció megvan-e még.</p>
+          <p>Ingyen: ajtó nyitása/zárása, fáklya átadása, csapórács-kar.</p>
+          <h3>2. Felderítő szakasz</h3>
+          <p>Ha a hős egy felfedezetlen perem (sárga csík) mellett áll, új lapka kerül le, és rá <b>egy szörnyet kell húzni</b>. A szörnyek nem tartoznak senkihez: közösen lépnek a kör végén.</p>
+          <p><b>Üres terem:</b> új lapkánál a játék dob egy d20-ast. 1–4 esetén (20%) a terem üres, nem kerül rá szörny. Ha a lapkán fekete háromszög van, a találkozás-lapot ilyenkor is húzni kell. A napló kiírja a dobást.</p>
+          <h3>3. Ellenség szakasz</h3>
+          <p><b>Találkozás-lapot kell húzni</b>, ha ebben a körben nem került le új lapka, vagy ha az új lapkán fekete háromszög van. 5 közös TP-ért semlegesíthetitek. Ha Tobbin nyitja a fekete háromszöges termet, azonnal észreveszi, ami ott lesben áll, és dob: d20 + 4, legalább 12 kell. Ha sikerül, nem kell lapot húzni, és 1 TP-t kaptok. A lap lehet esemény (pl. Rajtaütés: szörny jelenik meg a hős lapkáján) vagy csapda.</p>
+          <p><b>A főellenség minden hős köre után lép.</b> A többi szörny és csapda <b>közösen, a kör végén</b> cselekszik, miután minden hős sorra került: egyszer, együtt, mint egy csapat (a Vérszag-lap azonnal megmozgatja őket). A szörnyek minden lépés előtt mérlegelnek (lásd: Gondolkodó szörnyek), és a napló kiírja, mit és miért tesznek.</p>
+          <p><b>A csapda ott marad</b>, ahová lekerült, és minden szörnykörben újra támad, amíg valaki hatástalanítja. <b>Hatókör:</b> a Lengő penge és a Lángfúvóka a saját termében álló összes hőst támadja, a Méregtüskék a legközelebbi hősre lő a saját termében vagy egy vele összekötött szomszéd teremben. A pályán narancs szaggatott keret jelzi, meddig ér (a szomszéd termekben halványabb).</p>
+          <h3>Kalandok</h3>
+          <p>Minden kalandnak saját célja és főellensége van. A kaland különleges lapkája a lapkapakli utolsó lapjai között lapul. Amikor előkerül, rajta jelenik meg a főellenség. A főellenség minden Ellenség szakaszban cselekszik, bárki is a soros játékos, és mindig ő lép elsőként. Egyes kalandokban a körök száma is korlátozott.</p>
+          <h3>Kampány: A Feledés Tükre</h3>
+          <p>A három kaland egy történetet mesél el. A fejezetek sorban nyílnak meg: a következő csak akkor, ha az előzőt megnyertétek. Vereség után a fejezet újrajátszható, a kampány nem vész el. Minden fejezet bevezetővel indul, a főellenség felbukkanásakor és a fejezet végén újabb történetrész jön; ezeket a Kampánynaplóban bármikor újraolvashatjátok.</p>
+          <p><b>Öröklés:</b> a fejezet megnyerése után minden hős viszi a következő fejezetbe az elért szintjét és <b>egy</b> választott tárgyát. A tárgy kikerül a kincspakliból. A kampány haladása ebben a böngészőben marad; a Játékkód kampányjátéknál a haladást is átviszi a másik eszközre. A kampány egyelőre egy eszközön, felváltva játszható.</p>
+          <h3>Nehézség és Gyógyulás-zsetonok</h3>
+          <p>A kaland alap zsetonszámához minden további hős után +1 jár (egyedül játszva is +1), mert több hős több szörnyet húz. <b>Könnyű:</b> +2 zseton, a főellenség −2 ÉP, a szörnyek támadása −1. <b>Nehéz:</b> −1 zseton, a főellenség +2 ÉP, a szörnyek támadása +1. Az időkorlátos kalandban egyedül 9 körrel több idő jár. Minden kaland a hősök számához igazodik: egyedül, ketten vagy hárman játszva másképp alakul, hány terem üres, hány szörnycsoport vár egy teremben, mennyi életereje van a főellenségnek, és milyen gyorsan telik a figyelem-sáv.</p>
+          <h3>Kör eleje</h3>
+          <p>A mérgezett hős 1 sebzést kap, az égő hős is 1 sebzést kap. Az elesett hős feláll, ez 1 mozgásába kerül. A 0 életerővel kezdő hős Gyógyulás-zsetont használ. Ha nincs több zseton, a csapat elbukik.</p>
+          <h3>Tapasztalat és kincs</h3>
+          <p>A legyőzött szörnyek TP-je a közös kupacba kerül. Ha egy hős szörnyet győz le, húz egy kincset (körönként egyet), és a talált tárgy nála marad. <b>Csere:</b> szomszédos társsal adhattok át vagy cserélhettek tárgyat, kis akcióként (falsarkon és zárt ajtón át nem). Természetes 20-as dobásnál, ha van 5 TP, a hős szintet léphet.</p>
+          <h3>Online játék</h3>
+          <p>A Menüben szobát nyithatsz, vagy kóddal beléphetsz egy másik játékos szobájába. A házigazda választja a kalandot és a hősöket. Mindenki kiválasztja, melyik hőst viszi, és egy eszközön több hős is lehet. A szabályok ugyanazok, mint a helyi játékban.</p>
+          <p>Csak az léphet, akinek a hőse soron van, a szintlépésről pedig a hős gazdája dönt. A többiek élőben látják a táblát és a naplót. A lépés akkor számít megtörténtnek, amikor a szoba visszaigazolja, ezért mindenkinél ugyanabban a sorrendben történik minden.</p>
+          <p>Ha valaki kiesik, a játék megy tovább, amíg nem az ő hőse jön. Visszalépve onnan folytatja, ahol a többiek tartanak. Ha nem jön vissza, a házigazda átveheti a hőseit. A szoba 14 nap tétlenség után törlődik.</p>
+          <h3>Taktika</h3>
+          <ul>
+            <li><b>Rálátás:</b> falon, falsarkok között és zárt ajtón át nem lehet lőni.</li>
+            <li><b>Előny és hátrány:</b> a jó vagy rossz helyzet nem ±1/±2-t ad, hanem két d20-szal dobsz: előnynél a jobbik, hátránynál a rosszabbik számít. Ha egyszerre van előnyöd és hátrányod, kioltják egymást, és egy kockával dobsz. A napló kiírja mindkét kockát.</li>
+            <li><b>Fedezék (hátrány):</b> törmelék vagy falsarok a lövés vonalában (hősre és szörnyre is). Kék pajzs: itt nem látnak rád tisztán. A napló minden lövésnél kiírja a módosítókat, vagy azt, hogy tiszta volt a rálátás.</li>
+            <li><b>Magaslat (▲):</b> lövésnél előny, és 1 lapkával messzebbre.</li>
+            <li><b>Sötét lapka:</b> oda csak akkor lehet belőni, ha a fáklyás hős azon a lapkán áll.</li>
+            <li><b>Lövés közelharcban: hátrány</b>, <b>közrefogás: előny</b>, falsarkon át nincs közelharc.</li>
+            <li><b>Rövid íj</b> 1 lapkán túl hátrány, <b>hosszú íj</b> szomszédos célpontra hátrány.</li>
+            <li><b>Tereptárgyak:</b> a <b>törmelékre</b> (kőhalom) nem lehet rálépni, és fedezéket ad. A <b>szakadékra</b> (fekete mező) sem lehet rálépni, de át lehet látni és lőni felette, ezért fedezéket nem ad. A Pajzsütés belelökheti a szörnyet. A <b>fal</b> teljesen eltakar, a falsarok fedezéket ad.</li>
+          </ul>
+          <h3>Mozgás</h3>
+          <ul>
+            <li><b>Lapkák:</b> egy lapka 6×6 mező. Az átjárók az oldalak közepén vannak.</li>
+            <li><b>Őrködés:</b> támadás helyett őrt állhatsz a következő körödig. Az első szörnyre, amelyik lépése végén az alapképességed hatótávjába ér (közelharcban melléd, íjjal a látóteredbe), azonnal támadsz, még mielőtt ő támadhatna. A hős címkéjén „👁 őrködik” jelzi.</li>
+            <li><b>Nincs átlós lépés (alapból kikapcsolva):</b> hősök és szörnyek csak egyenesen léphetnek (fel, le, jobbra, balra), így egy átlós mező 2 lépésbe kerül. Támadni és a hatótávot mérni továbbra is átlósan is lehet: az átlósan szomszédos mező is „melletted” van.</li>
+            <li><b>Szörnyek sebessége:</b> minden szörny a saját sebességével lép (mezőben, a szörnylapon „Seb.”). Ha nem ér oda melléd, csak közelebb jön, így el lehet húzódni előle.</li>
+            <li><b>Közelharci zóna:</b> aki ellenfél melletti mezőre lép, annak ott véget ér a mozgása (hősnek és szörnynek is). Egy hős így eltorlaszolhat egy átjárót. Ellépni szabad.</li>
+            <li><b>Nehéz terep (kék, víz és laza kő):</b> rálépni 2 mozgáspontba kerül.</li>
+            <li><b>Ajtó:</b> új lapka felfedezésekor d20: 9+ esetén ajtó kerül a lapka bejáratára (kőkeret, nyitott ajtószárny). Mellette állva ingyen becsukhatod vagy kinyithatod. A csukott ajtón nem lehet átmenni és átlőni. A szörny odamegy, és betöri; ezzel véget ér a köre. A betört ajtón abban a szörnyszakaszban se ő, se más szörny nem jön át és nem támad át, csak a következőben.</li>
+            <li><b>Lökés (kis akció):</b> bármelyik hős meglökheti a mellette álló szörnyet. d20 + a hős lökőereje (Dorgan és Hrolf +3, Veyra +1) legalább 10 + a szörny súlya (a szörnylapon „Lökéshez”) kell. Siker esetén egy mezőt csúszik, egyenesen tőled elfelé: szakadékba lökve lezuhan (a főellenség csak a szélén kapaszkodik meg: 2 sebzés, elesik), olajra lökve megcsúszhat, tűzbe lökve meggyullad, gombatelepre lökve 1 sebzést kap. Ha fal, ajtó vagy más figura állja útját, elesik. A Pajzsütés találatkor ingyen is meglöki.</li>
+          </ul>
+          <h3>Állapotok</h3>
+          <p>Rövid állapotok hősön és szörnyön is. A figura címkéjén és a naplóban látszanak.</p>
+          <ul>
+            <li><b>⤓ Elesett:</b> közelharcban előnnyel, távolról hátránnyal lehet eltalálni, ő maga hátránnyal támad. A hős a köre elején feláll, ez 1 mozgásába kerül; a szörny a következő aktiválásakor áll fel, és akkor csak fele annyit léphet. Lökés, robbanás és leomló mennyezet okozza.</li>
+            <li><b>≋ Megtántorodott:</b> az első támadás ellene előnnyel megy, utána elmúlik.</li>
+            <li><b>✷ Vakított:</b> a következő támadásai hátránnyal mennek.</li>
+            <li><b>🔥 Ég:</b> a tűz meggyújtja: a köre elején 1 sebzést kap, 2 körig. Víz eloltja.</li>
+            <li><b>💧 Nedves:</b> aki sekély vízbe lép, 2 körig nedves. Nem gyullad meg, és az első tűz csak elgőzölögteti rajta a vizet.</li>
+          </ul>
+          <h3>Hősök együttműködése</h3>
+          <ul>
+            <li><b>Dorgan – Pajzsütés:</b> megtántorítja a szörnyet, így a társa előnnyel üthet rá.</li>
+            <li><b>Veyra – Holdfénypenge:</b> elvakítja a szörnyet, így hátránnyal támad.</li>
+            <li><b>Hrolf – Széles suhintás:</b> akit eltalál, földre dönti. A Tomboló csapások +1-et sebeznek elesett, megtántorodott vagy vakított szörnyre.</li>
+            <li><b>Tobbin – Tőrdöfés, Hátbaszúrás:</b> +1 sebzés, ha a szörny elesett, megtántorodott, vakított, vagy közre van fogva.</li>
+            <li><b>Mira – Tüzes nyíl:</b> íjával támadás helyett messziről meggyújthat egy olajfoltot.</li>
+          </ul>
+          <h3>Pályaelemek</h3>
+          <p>Új lapka felfedezésekor a játék dob egy d20-ast, és 11+ esetén egy pályaelem kerül a lapkára. Minden elem a hősökre és a szörnyekre egyformán hat. A gombok a hős lapján jelennek meg, ha elérsz egy elemet.</p>
+          <ul>
+            <li><b>Lőporos hordó:</b> célpontként támadhatod, mint egy szörnyet: válassz képességet, és koppints az aranykarikás hordóra. Közelharci képességgel mellőle, távolságival a hatótávján belül és rálátással (sötét lapkán csak akkor, ha világít rá a fáklya). Ha nem éred el, a súgó megírja, miért nem. A gombát és a repedt mennyezetet ugyanígy. Felrobban: a körülötte lévő 3×3 mezőn mindenki 2 sebzést kap, és a többi hordó, olaj, gomba és repedt mennyezet is begyullad (láncreakció). Amíg áll, fedezéket ad, és nem lehet rálépni.</li>
+            <li><b>Olajos hordó:</b> ha eltörik, 3×3-as olajfolt folyik ki. Aki olajra lép, dob egy d20-ast: 1–9 esetén elcsúszik, a mozgása véget ér, és kimarad a következő köréből. A szörny kihagyja a következő lépését.</li>
+            <li><b>Égő olaj:</b> a fáklyás hős kis akcióként meggyújthatja a mellette lévő olajat (a Tűzpalack és Mira tüzes nyila is meggyújtja). Az egész folt 2 körig ég. Aki benne áll vagy belelép, 1 sebzést kap, és meggyullad.</li>
+            <li><b>Hordók cipelése:</b> a szomszédos lőporos vagy olajos hordót kis akcióként felveheted. Cipelve nem támadhatsz, de viheted, kis akcióként leteheted, vagy támadás helyett legfeljebb 3 mezőre, rálátással elhajíthatod. A lőporos hordó épen landol (utána rá lehet lőni), az olajos szétreped. Vigyázz: ha a cipelő hőst tűz vagy robbanás éri, vagy egy lövész eltalálja, a hordó nála robban.</li>
+            <li><b>Csille:</b> a sínre állított bányacsille a kerekei irányába gurul, oldalra nem mozdítható (halvány nyilak mutatják az irányát). Ha a csille végénél, a kerekei vonalában állsz, kis akcióként <b>meglökheted</b>: legfeljebb 5 mezőt gurul, amíg falba, ajtóba, ládába vagy másik csillébe nem ütközik. Aki az útjába kerül (szörny vagy hős), 2 sebzést kap és elesik; a hordót szétzúzza (a lőporos felrobban), szakadékba lezuhan. Kis akcióként <b>húzhatod</b> is: egy mezőt hátralépsz, és magad után húzod. Áll, elállja az utat és fedezéket ad.</li>
+            <li><b>Fali fáklya:</b> egyes falak mellett fáklya ég a tartójában, és bevilágítja a lapkát. Mellé lépve kis akcióként leakaszthatod: a kezedben is világít, és közben támadhatsz. Leteheted vagy eldobhatod (olajra esve meggyújtja); a földön tovább ég, világít, és bárki felveheti.</li>
+            <li><b>Megjegyzések:</b> ha a mozdítható tárgyak (hordó, láda, csille, fáklya, kar…) fölé viszed az egeret, vagy rákoppintasz, a hős elmondja, mit gondol róla, például: „Lazán ül a tartójában. Szerintem ki tudom venni.”</li>
+            <li><b>Fáklyadobás:</b> a fáklyás hős kis akcióként legfeljebb 3 mezőre eldobhatja a fáklyát, ha rálát a célra (narancs keretes mezők). Olajra esve az egész folt lángra kap. A fáklya a földön marad, és bevilágítja a lapkáját; aki rálép, felveszi. Addig senkinél nincs fény.</li>
+            <li><b>Terjedő tűz:</b> az égő olaj mellett álló lőporos hordó felrobban, az olajos hordó szétreped és az olaja is meggyullad, a gombatelep spórafelhőt ereget.</li>
+            <li><b>A szörnyek kerülik a tüzet:</b> égő mezőre csak akkor lépnek, ha máshogy nem jutnak közelebb. A lángfal így feltartja őket.</li>
+            <li><b>Repedt mennyezet:</b> támadás helyett ledönthető, ha mellette állsz. Aki alatta áll, 3 sebzést kap. Ha üres marad a mező, törmelék lesz a helyén (fedezék, nem lehet rálépni).</li>
+            <li><b>Láda:</b> egy mozgásért egy mezővel arrébb tolhatod, tőled egyenesen elfelé. Fedezéket ad, és elzárhatsz vele egy átjárót.</li>
+            <li><b>Mérgező gombatelep:</b> aki rálép, vagy akit belelöknek, mérgezett lesz (a szörny 1 sebzést kap). Ha szétvered, spórafelhő száll fel a 3×3 mezőre.</li>
+            <li><b>Csapórács:</b> a lapka bejáratánál áll, a kar a lapkán belül van. A kar mellett állva ingyen leengedheted vagy felhúzhatod. Leengedve senki nem jut át rajta, és a szörnyek nem tudják betörni.</li>
+            <li><b>Gyógyforrás:</b> aki rajta fejezi be a hős szakaszát, 1 életerőt gyógyul. 2 korty után kiapad.</li>
+          </ul>
+          <h3>Szörnyek</h3>
+          <ul>
+            <li><b>Riadó:</b> az új lapkán felbukkanó szörny az első Ellenség szakaszában csak felriad: nem lép és nem támad. Van egy teljes köröd reagálni (hátrálni, fedezékbe állni, ajtót zárni, őrt állni). (A Rajtaütés-lap szörnye kivétel: az azonnal támad.)</li>
+            <li><b>Észlelés:</b> a szörny csak akkor indul felétek, ha észrevett valakit. Azt veszi észre, akire szabad rálátása van a látótávolságán belül (a szörnylapon: „Lát N mezőt”). Az íjászok messze látnak (12 mező), a farkas és a lidércfény 10, a kobold és a goblin 8, a Rúnakő-őr és a patkányraj 6, a bogár 5, a spóraszívó csak 4 mezőre. Sötétben álló hőst feleakkora távolságból lát meg. Akkor is felfigyel, ha megsebzik, ha valaki mellé lép, vagy ha egy társa, akit lát, riadót fúj. Aki egyszer észrevett, nem felejt. A főellenségek mindig tudnak rólatok.</li>
+            <li><b>Sötétség:</b> sötétben álló szörnyre nem lehet lőni, csak szomszédból ütni. Ha emiatt nincs célpont, a képességkártyán kiírja: „sötétben van: fáklya kell”.</li>
+            <li><b>Gondolkodó szörnyek:</b> a szörnyek nem kártyasort követnek, hanem minden lépésük előtt mérlegelnek: kit érnek el, ki sebesült, ki áll fedezék nélkül, hol veszélyes megállni. Sebesülten óvatosabbak, körbezárják a hőst, nem állnak a saját lövészeik útjába, és arra haragszanak, aki megsebezte őket. Hogy mit miért tesz, azt a napló mindig leírja. A fajták saját trükkjeit a szörnylap mutatja (koppints a szörnyre). Könnyű fokozaton kapkodóbbak, Nehézen hidegfejűek.</li>
+            <li><b>Lebegők</b> (Lidércfény, Ködkirálynő): átszállnak a szakadék, a ledőlt oszlop, a ládák és a hordók fölött, amit a többieknek meg kell kerülniük. Nem csúsznak el az olajon, és nem lehet őket a mélybe lökni.</li>
+            <li><b>Lesben álló</b> (Kőbőrű leső): rejtve kerül le, csak egy <b>?</b> jel látszik, és nem lehet megtámadni. Aki mellé lép, arra előugrik, és +2-vel (meglepetés) támad, de csak ha a hős magányos vagy sebesült: ha a társai közel vannak, hagyja elmenni, és később átoson egy jobb rejtekhelyre. A <b>fáklyás hős</b> biztonságosan leleplezi, ha a lapkájára vagy mellé lép. Ki is lehet kerülni.</li>
+            <li><b>Hátráló lövész</b> (Parittyás kobold): ha mellé lépsz, elhátrál (legfeljebb 2 mezőt) oda, ahonnan még rád lát, lehetőleg fedezék mögé, és onnan lő.</li>
+            <li><b>Hívó</b> (Kürtös goblin): az első lépésében elbújik a hősök szeme elől, és megfújja a kürtjét. Ha a következő Ellenség szakaszáig életben marad, erősítés érkezik a szörnypakliból, a hősök háta mögé. Őt érdemes elsőként leszedni.</li>
+            <li><b>Falka</b> (Barlangi patkányraj): ketten bújnak elő. Támadásnál +1 minden további falkatagért, amely ugyanazon hős mellett áll.</li>
+            <li><b>Őrző</b> (Rúnakő-őr): soha nem mozdul, és ellökni sem lehet. Ha mellé lépsz, erősen üt; messzebbről, ha 2 lapkán belül rálát valakire, rúnavillámot lő rá; ha ketten vagy többen álltok mellette, rúnalöketet bocsát ki, ami mindenkit ellök és megsebez. Aki legyőzi, a szokásos kincs mellé még egyet húz.</li>
+            <li><b>Ravasz szörnyek:</b> a szörnyek is használják a pályát. A lövész támadás helyett rálő a lőporos hordóra, ha mellette hős áll (és szörny nem), vagy a hordót cipelő hősre lő. A közelharcos szörny megpróbálja szakadékba vagy égő olajba lökni a hőst, ha az a szélén áll, és mögötte ott a mélység vagy a tűz (d20 + a szörny súlya legalább 10 + a hős lökőereje). A szakadék szélén a hős megkapaszkodik: 2 sebzés, elesik. Ne állj a szakadék vagy a tűz szélén úgy, hogy a szörny a túloldalon van!</li>
+          </ul>
+          <h3>Hangok és készítők</h3>
+          <p>A hangeffektek, a zene és a hangulati háttérhangok mesterséges intelligenciával készültek (Stable Audio, Stability AI Community License). Ahol egy hangfájl még nem töltődött be, a játék saját, szintetizált hangja szól. <b>Powered by Stability AI</b>. A sztoriképernyők narrációja ElevenLabs-szal készült (Erik hangja); a narrátor a képre koppintva vagy továbblépéskor elhallgat, hangereje a Beállításokban állítható.</p>
+        </div>
+      </div>
+      <div id="dialog" hidden><div class="card" id="dialog-card"></div></div>
+    </div>
+  </body>
+</html>
