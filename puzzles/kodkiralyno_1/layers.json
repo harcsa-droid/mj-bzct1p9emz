@@ -1,0 +1,120 @@
+{
+ "layers": [
+  {
+   "name": "zar_0",
+   "mode": "alpha",
+   "rect": [
+    2753,
+    217,
+    2968,
+    334
+   ]
+  },
+  {
+   "name": "zar_1",
+   "mode": "alpha",
+   "rect": [
+    2753,
+    320,
+    2968,
+    437
+   ]
+  },
+  {
+   "name": "zar_2",
+   "mode": "alpha",
+   "rect": [
+    2753,
+    424,
+    2968,
+    541
+   ]
+  },
+  {
+   "name": "kapu_nyitva",
+   "mode": "alpha",
+   "rect": [
+    2720,
+    80,
+    2985,
+    591
+   ]
+  },
+  {
+   "name": "mecses_B2",
+   "mode": "alpha",
+   "rect": [
+    1414,
+    1236,
+    1510,
+    1410
+   ],
+   "src": "mecses"
+  },
+  {
+   "name": "mecses_J0",
+   "mode": "alpha",
+   "rect": [
+    2243,
+    668,
+    2327,
+    819
+   ],
+   "src": "mecses"
+  },
+  {
+   "name": "mecses_J1",
+   "mode": "alpha",
+   "rect": [
+    2271,
+    942,
+    2361,
+    1105
+   ],
+   "src": "mecses"
+  },
+  {
+   "name": "mecses_J2",
+   "mode": "alpha",
+   "rect": [
+    2330,
+    1236,
+    2426,
+    1410
+   ],
+   "src": "mecses"
+  },
+  {
+   "name": "mecses_B1",
+   "mode": "alpha",
+   "rect": [
+    1479,
+    942,
+    1569,
+    1105
+   ],
+   "src": "mecses"
+  },
+  {
+   "name": "mecses_B0",
+   "mode": "alpha",
+   "rect": [
+    1513,
+    668,
+    1597,
+    819
+   ],
+   "src": "mecses"
+  }
+ ],
+ "flames": [
+  [
+   1380,
+   660
+  ],
+  [
+   2470,
+   660
+  ]
+ ]
+}
