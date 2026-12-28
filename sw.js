@@ -1,7 +1,7 @@
 // Offline support: the app shell is cached on first visit; afterwards the game
 // works without a network. Each build has its own cache name, so an update
 // replaces the old files on the next visit.
-const CACHE = "melyjarok-9cad046e5e";
+const CACHE = "melyjarok-eae57849de";
 
 self.addEventListener("install", (e) => {
   // cache: "reload" skips the browser's HTTP cache, so a file replaced under the same name is fetched fresh
